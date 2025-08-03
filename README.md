@@ -278,4 +278,4 @@ Status Code        Description
 
 ## Deployment 
 
-**LiveURLLink**: 
+**LiveURLLink**: https://wellness-p-netlify-app.netlify.app
